@@ -38,8 +38,4 @@ A secure backend for a social media platform.
 ### [DSA](https://github.com/pritikajha2005/DSA)
 My Data Structures and Algorithms practice in C++, organised by topic (Arrays, Strings, Linked List, Stack).
 
-## 📊 GitHub Stats
-
-![Pritika's GitHub stats](https://github-readme-stats.vercel.app/api?username=pritikajha2005&show_icons=true&hide_border=true)
-
 ⭐ Thanks for visiting my profile!
