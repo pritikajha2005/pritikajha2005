@@ -36,6 +36,6 @@ A secure backend for a social media platform.
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `JWT`
 
 ### [DSA](https://github.com/pritikajha2005/DSA)
-My Data Structures and Algorithms practice in C++, organised by topic (Arrays, Strings, Linked List, Stack).
+My Data Structures and Algorithms practice in C++.
 
 ⭐ Thanks for visiting my profile!
